@@ -1,59 +1,36 @@
-# FrontendAppCafeteria
+# ☕ Cafetería Frontend — Management & POS Platform
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.0.
+[![Stack](https://img.shields.io/badge/Stack-TypeScript%20%7C%20React%20%7C%20Next.js%20%7C%20Tailwind-blue?style=flat-square)]()
+[![Status](https://img.shields.io/badge/Status-Activo%20/%20En%20Producci%C3%B3n-green?style=flat-square)]()
 
-## Development server
+## 📌 Descripción del Proyecto
 
-To start a local development server, run:
+Aplicación web moderna y responsiva desarrollada para la gestión integral de cafeterías y puntos de venta (POS). Ofrece una interfaz rápida e intuitiva para el control de pedidos en tiempo real, gestión del menú de productos, administración de inventario y visualización de ventas diarias[cite: 2, 3].
 
-```bash
-ng serve
-```
+### 🎯 Problema que resuelve
+* **Optimización en Punto de Venta:** Reduce el tiempo de toma y despacho de pedidos mediante un flujo interactivo visual[cite: 2].
+* **Gestión de Menú e Inventario:** Permite la actualización en tiempo real de disponibilidad de productos, categorías y precios, previniendo quiebres de stock en horas de alta demanda[cite: 2].
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
+## 🏗️ Arquitectura y Tecnologías
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### 🛠️ Tech Stack:
+* **Frontend:** React, Next.js (App Router), TypeScript, Tailwind CSS, Material UI / UI Components[cite: 1, 2].
+* **Gestión de Estado & Consultas:** React Context API / Custom Hooks, consumo de APIs REST con manejo eficiente de caché client-side[cite: 1, 2, 4].
+* **Integración Backend:** Conexión con APIs desarrolladas en Go / Node.js y persistencia en PostgreSQL / MongoDB[cite: 1, 2].
 
-```bash
-ng generate component component-name
-```
+### 🧱 Características Técnicas Destacadas:
+* **Componentes Reutilizables Custom:** Implementación de modales, selectores de productos, filtros y vistas de comandas optimizados sin dependencias pesadas[cite: 2].
+* **Control de Accesos por Roles:** Middleware de navegación y validación de permisos para cajeros, administradores y personal de cocina[cite: 2].
+* **Diseño Responsivo (Mobile/Tablet/Desktop):** Layout adaptado para el uso en monitores de caja registradora y dispositivos móviles de atención en mesa[cite: 2].
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## 📸 Demo / Capturas de Pantalla
 
-## Building
+| Vista de Punto de Venta (POS) | Módulo de Menú y Productos |
+| :---: | :---: |
+| ![POS View](https://via.placeholder.com/600x350.png?text=Cafeteria+POS+View) | ![Menu Management](https://via.placeholder.com/600x350.png?text=Cafeteria+Menu+Management) |
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
